@@ -23,3 +23,12 @@ This repo contains a turtlebot commander package , with the following files:
 4. trapazoidal_profile_testing : This program implements trapazoidal motion profile , where the robot accelarates for the 1st 1/3rd part . it stays constant in the 2nd 1/3rd part and decelarates using PID for the last 1/3rd part.
 5. path_smoothing : This program implements a path smoothening algorithm , which creates a sset of waypoints in between to create a smooth trajectory , then the traversal is done using PID to ensure smooth flow between smaller waypoints.
 
+
+Instruction to Launch : 
+1. Launch the Gazebo World with Turtlebot with model as "waffle": `ros2 launch turtlebot3_gazebo empty_world.launch.py`
+2. Run the packages and commands using : `ros2 run` 
+
+- `ros2 run turtlebot_commander test_waypoints`
+- `ros2 run turtlebot_commander trapazoidal_profile_testing`
+- `ros2 run turtlebot_commander pid_testing`
+- `ros2 run turtlebot_commander path_smoothing`
